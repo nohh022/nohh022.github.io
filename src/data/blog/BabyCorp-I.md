@@ -5,7 +5,7 @@ title: BabyCorp I
 slug: babycorp-i
 platform: The Hackers Labs
 ogImage: ../../assets/images/thehackerslabs/babycorp-i/babycorp-i.jpg
-featured: true
+featured: false
 tags:
   - linux 
   - arbitrary file read
