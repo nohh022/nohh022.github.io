@@ -5,7 +5,7 @@ title: TocTou
 slug: toctou
 platform: Dockerlabs
 ogImage: ../../assets/images/dockerlabs/toctou/toctou.jpg
-featured: true
+featured: false
 tags:
   - linux 
   - race condition
