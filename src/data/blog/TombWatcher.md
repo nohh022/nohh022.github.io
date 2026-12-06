@@ -1,7 +1,7 @@
 ---
 creator: nohh022
 pubDatetime: 2026-12-04T01:00:00Z
-title: TombWatcher-HTB
+title: TombWatcher HTB
 slug: tombwatcher-htb
 platform: HTB
 ogImage: ../../assets/images/htb/tombwatcher/tombwatcher.jpg

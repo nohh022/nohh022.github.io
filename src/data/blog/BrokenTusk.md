@@ -5,7 +5,7 @@ title: BrokenTusk
 slug: brokentusk
 platform: Vulnyx
 ogImage: ../../assets/images/vulnyx/brokentusk/brokentusk.jpg
-featured: true
+featured: false
 tags:
  - cve
  - reversering
