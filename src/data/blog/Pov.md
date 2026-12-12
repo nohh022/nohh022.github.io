@@ -5,7 +5,7 @@ title: Pov HTB
 slug: pov-htb
 platform: HTB
 ogImage: ../../assets/images/htb/pov/pov.jpg
-featured: true
+featured: false
 tags:
   - windows server 
   - lfi
