@@ -5,7 +5,7 @@ title: TombWatcher HTB
 slug: tombwatcher-htb
 platform: HTB
 ogImage: ../../assets/images/htb/tombwatcher/tombwatcher.jpg
-featured: true
+featured: false
 tags:
   - windows server 
   - active directory
