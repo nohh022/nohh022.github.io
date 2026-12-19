@@ -5,7 +5,7 @@ title: VulnCicada HTB
 slug: vulncicada-htb
 platform: HTB
 ogImage: ../../assets/images/htb/vulncicada/vulncicada.jpg
-featured: true
+featured: false
 tags:
   - windows server 
   - active directory
