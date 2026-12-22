@@ -5,7 +5,7 @@ title: Voleur HTB
 slug: voleur-htb
 platform: HTB
 ogImage: ../../assets/images/htb/voleur/voleur.jpg
-featured: true
+featured: false
 tags:
   - windows server 
   - active directory
@@ -15,8 +15,6 @@ tags:
 description:
   Write up de la máquina Voleur de la plataforma Hack The Box (HTB)
 ---
-
-## Información General
 
 ![logo](../../assets/images/htb/voleur/voleur.jpg)
 

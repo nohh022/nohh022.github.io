@@ -16,8 +16,6 @@ description:
   Write up de la máquina VulnCicada de la plataforma Hack The Box (HTB)
 ---
 
-## Información General
-
 ![logo](../../assets/images/htb/vulncicada/vulncicada.jpg)
 
 ## Table of contents

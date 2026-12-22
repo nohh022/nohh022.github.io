@@ -15,8 +15,6 @@ description:
   Write up de la máquina Administrator de la plataforma Hack The Box (HTB)
 ---
 
-## Información General
-
 ![logo](../../assets/images/htb/administrator/administrator.jpg)
 
 ## Table of contents

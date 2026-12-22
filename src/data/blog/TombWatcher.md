@@ -16,8 +16,6 @@ description:
   Write up de la máquina TombWatcher de la plataforma Hack The Box (HTB)
 ---
 
-## Información General
-
 ![logo](../../assets/images/htb/tombwatcher/tombwatcher.jpg)
 
 ## Table of contents
@@ -238,7 +236,7 @@ SMB         10.129.232.167  445    DC01             [*] Windows 10 / Server 2019
 SMB         10.129.232.167  445    DC01             [+] tombwatcher.htb\ansible_dev$:49ac0e043f08822a1d5ac558277e1cfb 
 ```
 
-### Ansible_dev$ --> Sam (ForgeChangePassword)
+### Ansible_dev$ --> Sam (ForceChangePassword)
 
 Ansible_dev$ tiene el permiso **ForceChangePassword** sobre sam. Con este permiso podemos modificar la contraseña de este usuario.
 

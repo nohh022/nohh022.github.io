@@ -16,8 +16,6 @@ description:
   Write up de la máquina Pov de la plataforma Hack The Box (HTB)
 ---
 
-## Información General
-
 ![logo](../../assets/images/htb/pov/pov.jpg)
 
 ## Table of contents

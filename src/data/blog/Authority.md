@@ -15,8 +15,6 @@ description:
   Write up de la máquina Authority de la plataforma Hack The Box (HTB)
 ---
 
-## Información General
-
 ![logo](../../assets/images/htb/authority/authority.jpg)
 
 ## Table of contents
